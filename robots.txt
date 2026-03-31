@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arthurpierrey.github.io/ogpreview/sitemap.xml
